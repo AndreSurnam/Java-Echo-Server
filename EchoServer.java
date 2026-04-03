@@ -1,6 +1,10 @@
 import java.net.*;
 import java.util.Scanner;
 
+/*
+Code modified by: Andre Tolentino / N01633111
+*/
+
 public class EchoServer {
     public static void main (String[] args) throws Exception {
     // Step A: Create a socket to listen on port 5000
@@ -39,7 +43,7 @@ public class EchoServer {
         String webData = s.useDelimiter("\\A").next(); 
 
         s.close();
-
+v
         // Stores bytes of JSON string into an array of bytes
         byte[] quote = webData.getBytes();
         // Creates quotePacket with info from the packet
